@@ -1,1 +1,1 @@
-# Logica de progrmacion
+# Logica de programacion
